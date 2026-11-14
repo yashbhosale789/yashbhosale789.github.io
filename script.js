@@ -1,31 +1,65 @@
-// Initialize AOS
-AOS.init({ duration: 1000, once: true });
+import { askOrFallback } from './chat.js';
 
-// Particles.js for hero section
-particlesJS("particles-js", {
-    particles: {
-        number: { value: 80, density: { enable: true, value_area: 800 } },
-        color: { value: "#D4A017" },
-        shape: { type: "circle" },
-        opacity: { value: 0.5, random: true },
-        size: { value: 3, random: true },
-        line_linked: { enable: true, distance: 150, color: "#D4A017", opacity: 0.4, width: 1 },
-        move: { enable: true, speed: 2, direction: "none", random: false, straight: false, out_mode: "out", bounce: false }
-    },
-    interactivity: {
-        detect_on: "canvas",
-        events: { onhover: { enable: true, mode: "grab" }, onclick: { enable: true, mode: "push" }, resize: true },
-        modes: { grab: { distance: 140, line_linked: { opacity: 1 } }, push: { particles_nb: 4 } }
-    },
-    retina_detect: true
-});
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// Smooth scrolling for nav links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
-    });
-});
+// Typed tagline (lines from the GitHub profile)
+const LINES = [
+  '> RAG systems that cite their sources, or abstain',
+  '> Measured, not claimed: evals before opinions',
+  '> LangGraph agents · hybrid retrieval · LLM judges',
+  '> From notebook to production on AWS',
+];
+const linesEl = document.getElementById('lines');
+if (reduced) {
+  linesEl.textContent = LINES[0];
+} else {
+  (async () => {
+    for (let n = 0; ; n++) {
+      const t = LINES[n % LINES.length];
+      for (let i = 1; i <= t.length; i++) { linesEl.textContent = t.slice(0, i); await sleep(28); }
+      await sleep(1800);
+    }
+  })();
+}
+
+// Chat
+const msgs = document.getElementById('msgs');
+const form = document.getElementById('f');
+const input = document.getElementById('q');
+const sendBtn = form.querySelector('button');
+const offlineEl = document.getElementById('offline');
+const history = [];
+let busy = false;
+
+function bubble(cls, text) {
+  const d = document.createElement('div');
+  d.className = 'm ' + cls;
+  d.textContent = text;
+  msgs.appendChild(d);
+  msgs.scrollTop = msgs.scrollHeight;
+  return d;
+}
+
+async function ask(question) {
+  const q = question.trim();
+  if (!q || busy) return;
+  busy = input.disabled = sendBtn.disabled = true;
+  bubble('u', q);
+  history.push({ role: 'user', content: q });
+  const d = bubble('b', '…');
+  const { text, offline } = await askOrFallback(history);
+  offlineEl.hidden = !offline;
+  if (reduced) {
+    d.textContent = text;
+  } else {
+    for (let i = 1; i <= text.length; i += 2) { d.textContent = text.slice(0, i); msgs.scrollTop = msgs.scrollHeight; await sleep(12); }
+    d.textContent = text;
+  }
+  history.push({ role: 'assistant', content: text });
+  busy = input.disabled = sendBtn.disabled = false;
+  input.focus();
+}
+
+form.addEventListener('submit', e => { e.preventDefault(); const v = input.value; input.value = ''; ask(v); });
+document.querySelectorAll('#chips button').forEach(b => b.addEventListener('click', () => ask(b.textContent)));
