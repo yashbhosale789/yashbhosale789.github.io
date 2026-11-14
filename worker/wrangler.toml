@@ -1,0 +1,16 @@
+name = "portfolio-chat"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+GROQ_MODEL = "openai/gpt-oss-120b"
+ALLOWED_ORIGIN = "https://yashbhosale789.github.io"
+
+# 10 chat requests per minute per visitor IP
+[[ratelimits]]
+name = "CHAT_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60
