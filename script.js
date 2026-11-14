@@ -48,6 +48,7 @@ async function ask(question) {
   bubble('u', q);
   history.push({ role: 'user', content: q });
   const d = bubble('b', '…');
+  msgs.setAttribute('aria-busy', 'true'); // screen readers announce the finished reply once, not every typed chunk
   const { text, offline } = await askOrFallback(history);
   offlineEl.hidden = !offline;
   if (reduced) {
@@ -56,6 +57,7 @@ async function ask(question) {
     for (let i = 1; i <= text.length; i += 2) { d.textContent = text.slice(0, i); msgs.scrollTop = msgs.scrollHeight; await sleep(12); }
     d.textContent = text;
   }
+  msgs.removeAttribute('aria-busy');
   history.push({ role: 'assistant', content: text });
   busy = input.disabled = sendBtn.disabled = false;
   input.focus();

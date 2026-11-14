@@ -2,6 +2,7 @@ import { SYSTEM_PROMPT } from './profile.js';
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const MAX_CONTENT = 500;
+const MAX_ASSISTANT = 1000; // model replies can run long; trim instead of rejecting the visitor's next turn
 const MAX_HISTORY = 8;
 const LOCAL_ORIGIN = /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 
@@ -38,15 +39,15 @@ export async function handleChat(request, env, fetchImpl) {
   const history = body.messages
     .filter(m => (m?.role === 'user' || m?.role === 'assistant') && typeof m.content === 'string')
     .slice(-MAX_HISTORY)
-    .map(({ role, content }) => ({ role, content }));
+    .map(({ role, content }) => ({ role, content: role === 'assistant' ? content.slice(0, MAX_ASSISTANT) : content }));
   if (!history.length) return json(400, { error: 'no messages' });
-  if (history.some(m => m.content.length > MAX_CONTENT)) return json(400, { error: `messages are limited to ${MAX_CONTENT} characters` });
+  if (history.some(m => m.role === 'user' && m.content.length > MAX_CONTENT)) return json(400, { error: `messages are limited to ${MAX_CONTENT} characters` });
 
   try {
     const res = await fetchImpl(GROQ_URL, {
       method: 'POST',
       headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: env.GROQ_MODEL, messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history], max_tokens: 400, temperature: 0.3 }),
+      body: JSON.stringify({ model: env.GROQ_MODEL, messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history], max_tokens: 400, temperature: 0.3, reasoning_effort: 'low' }),
     });
     if (!res.ok) return json(502, { error: `upstream ${res.status}` });
     const reply = (await res.json())?.choices?.[0]?.message?.content?.trim();

@@ -44,3 +44,13 @@ test('askOrFallback: network error → canned, offline', async () => {
   assert.equal(r.offline, true);
   assert.match(r.text, /LangGraph/);
 });
+
+test('askWorker times out instead of hanging', async () => {
+  const fetchImpl = (url, init) => new Promise((_, reject) => init.signal.addEventListener('abort', () => reject(init.signal.reason)));
+  await assert.rejects(askWorker([{ role: 'user', content: 'x' }], { url: 'https://w', fetchImpl, timeoutMs: 50 }), { name: 'TimeoutError' });
+});
+
+test('chat.js source never contains "freelance"', async () => {
+  const { readFile } = await import('node:fs/promises');
+  assert.doesNotMatch(await readFile(new URL('../chat.js', import.meta.url), 'utf8'), /freelance/i);
+});

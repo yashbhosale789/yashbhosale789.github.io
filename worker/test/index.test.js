@@ -128,3 +128,16 @@ test('prompt rules present', () => {
   assert.match(SYSTEM_PROMPT, /bhosaleyash789@gmail\.com/);
   assert.doesNotMatch(SYSTEM_PROMPT, /confidential|Mindsprint.*present/i);
 });
+
+test('long assistant turn is truncated, not rejected', async () => {
+  const g = ok();
+  const res = await handleChat(req({ messages: [{ role: 'user', content: 'hi' }, { role: 'assistant', content: 'a'.repeat(1500) }, { role: 'user', content: 'more' }] }), env(), g);
+  assert.equal(res.status, 200);
+  assert.equal(g.calls[0].body.messages[2].content.length, 1000);
+});
+
+test('Groq body asks for low reasoning effort', async () => {
+  const g = ok();
+  await handleChat(req(user('hi')), env(), g);
+  assert.equal(g.calls[0].body.reasoning_effort, 'low');
+});
