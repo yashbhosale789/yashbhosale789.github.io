@@ -1,537 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfolio of Yash Bhosale, SAP Full Stack Developer specializing in UI5, Fiori, SAP BTP, and Generative AI solutions.">
-    <meta name="keywords"
-        content="Yash Bhosale, SAP Developer, UI5, Fiori, SAP BTP, Generative AI, Full Stack Developer">
-    <meta name="author" content="Yash Bhosale">
-    <title>Yash Bhosale | Portfolio</title>
-    <link rel="icon" type="image/png" href="https://via.placeholder.com/32">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
-        rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Bhosale · AI Engineer</title>
+<meta name="description" content="Yash Bhosale, AI Engineer in Bangalore. Production RAG systems, LangGraph agents and LLM evaluation. Open to work.">
+<meta property="og:title" content="Yash Bhosale · AI Engineer">
+<meta property="og:description" content="Yash Bhosale, AI Engineer in Bangalore. Production RAG systems, LangGraph agents and LLM evaluation. Open to work.">
+<meta property="og:url" content="https://yashbhosale789.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230c0b16'/><text x='32' y='42' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' fill='%23a78bfa'>YB</text></svg>">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="script.js"></script>
 </head>
-
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">Yash Bhosale</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div id="particles-js"></div>
-        <div class="hero-content" data-aos="fade-up">
-            <h1 class="display-4 fw-bold mb-3">Yash Bhosale</h1>
-            <p class="lead mb-4">SAP Full Stack Developer | Specialist in UI5, Fiori, SAP BTP, and Generative AI</p>
-            <a href="#projects" class="btn btn-primary btn-lg">Explore My Work</a>
-        </div>
-    </section>
+<nav><div class="wrap">
+  <b>yash.ai</b>
+  <div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a class="hire" href="#hire">Hire me</a></div>
+</div></nav>
 
-    <!-- About Section -->
-    <section id="about" class="py-5">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">About</h2>
-            <p class="lead text-center mb-5" data-aos="fade-up" data-aos-delay="100">
-                A dedicated Junior Consultant and SAP Full Stack Developer based in Bangalore, India, I specialize in
-                delivering innovative, cloud-native solutions on the SAP Business Technology Platform (BTP). With
-                expertise in SAP UI5, Fiori, and the Cloud Application Programming Model (CAP), complemented by
-                proficiency in Generative AI through SAP AI Core and AI Launchpad, I architect scalable applications
-                that drive business transformation. My technical foundation in JavaScript, Python, and modern SAP
-                practices enables me to address complex challenges with precision and excellence.
-            </p>
+<main class="wrap">
+  <!-- HERO + CHAT -->
+  <section style="padding-top:28px">
+    <div class="bento">
+      <div class="tile hero s4">
+        <div class="tag">AI Engineer · Bangalore · Open to work</div>
+        <h1>Yash Bhosale</h1>
+        <p class="lede">I build retrieval and agent systems that hold up outside a demo, and I measure them before I tune them.</p>
+        <div class="lines" id="lines" aria-live="polite"></div>
+        <div class="cta">
+          <a class="btn pri" href="#work">See the work</a>
+          <a class="btn" href="https://yash-pkb-rag.duckdns.org" target="_blank" rel="noopener">Try my live RAG ↗</a>
+          <a class="btn" href="#hire">Hire me</a>
         </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">Technical Skills</h2>
-            <div class="row g-4">
-                <div class="col-md-6" data-aos="fade-right">
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>SAP Fiori & UI5</span><span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>SAP BTP & CAP</span><span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>Generative AI</span><span>80%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>JavaScript & Node.js</span><span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 85%"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-left">
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>Python & Machine Learning</span><span>80%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 80%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>SQL & PostgreSQL</span><span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>Docker & Kubernetes</span><span>75%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 75%"></div>
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <div class="d-flex justify-content-between">
-                            <span>Cloud Foundry & Kyma</span><span>80%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 80%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="tile chat s2">
+        <div class="t">✦ Ask my portfolio <span id="offline" hidden>· offline mode</span></div>
+        <div class="msgs" id="msgs" aria-live="polite"><div class="m b">Hi! Ask me anything about Yash's work.</div></div>
+        <div class="chips" id="chips">
+          <button>What's Yash's best project?</button>
+          <button>How does Yash evaluate RAG?</button>
+          <button>Can I hire Yash?</button>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-5">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">Selected Projects</h2>
-            <div class="row g-4">
-                <div class="col-md-6" data-aos="fade-up">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">CAP Application Deployment</h3>
-                            <p class="card-text">Orchestrated the development and deployment of multiple CAP
-                                applications to SAP BTP Cloud Foundry, leveraging HANA Cloud and PostgreSQL. Facilitated
-                                seamless migration from ECC to S/4HANA, configuring standard applications and creating
-                                Catalogs, Spaces, and Pages.</p>
-                            <p><strong>Technologies:</strong> SAP BTP, CAP, HANA Cloud, PostgreSQL, Kyma</p>
-                            <a href="https://github.com/yashbhosale789/CAPM-PostgreSQL" target="_blank"
-                                class="btn btn-primary">View Project</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Generative AI Similarity Search</h3>
-                            <p class="card-text">Engineered a Generative AI application for similarity search using SAP
-                                AI Core, AI Launchpad, and HANA Cloud. Developed an alternative implementation with the
-                                Xenoova-Transformer Node.js library.</p>
-                            <p><strong>Technologies:</strong> SAP AI Core, AI Launchpad, HANA Cloud, Node.js</p>
-                            <div class="d-flex gap-2">
-                                <a href="https://github.com/yashbhosale789/Similarity-Search" target="_blank"
-                                    class="btn btn-primary">View Primary</a>
-                                <a href="https://github.com/yashbhosale789/Similarity-Search-Xenova" target="_blank"
-                                    class="btn btn-outline-primary">View Alternative</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Conversational AI Chatbot</h3>
-                            <p class="card-text">Developed a conversational chatbot using SAP GenAI Hub to automate user
-                                interactions and enhance engagement.</p>
-                            <p><strong>Technologies:</strong> SAP GenAI Hub, JavaScript</p>
-                            <a href="https://github.com/yashbhosale789/CSR-Agent" target="_blank"
-                                class="btn btn-primary">View Project</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Time Series Forecasting</h3>
-                            <p class="card-text">Developed a machine learning model for time series forecasting using
-                                SES, DES, TES, ARIMA, SARIMA, XGBoost, Prophet, and Random Forest algorithms, integrated
-                                with a Streamlit frontend.</p>
-                            <p><strong>Technologies:</strong> Python, Streamlit, Machine Learning</p>
-                            <div class="d-flex gap-2">
-                                <a href="https://github.com/yashbhosale789/Time-Series-Forecasting" target="_blank"
-                                    class="btn btn-primary">View Primary</a>
-                                <a href="https://github.com/yashbhosale789/Time-Series-Forecasting-Enhanced"
-                                    target="_blank" class="btn btn-outline-primary">View Enhanced</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Human Eye Disease Detection</h3>
-                            <p class="card-text">Implemented a deep learning application using convolutional neural
-                                networks (CNN) for detecting human eye diseases, showcased through CodeChamps
-                                initiatives.</p>
-                            <p><strong>Technologies:</strong> Python, Deep Learning, CNN</p>
-                            <a href="https://github.com/yashbhosale789" target="_blank" class="btn btn-primary">View
-                                Project</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Automatic Number Plate Detection</h3>
-                            <p class="card-text">Developed an AI-driven application for automatic number plate detection
-                                using deep learning techniques, implemented during CodeChamps initiatives.</p>
-                            <p><strong>Technologies:</strong> Python, Deep Learning, Computer Vision</p>
-                            <div class="d-flex gap-2">
-                                <a href="https://github.com/yashbhosale789/Automatic-Number-Plate-Detection"
-                                    target="_blank" class="btn btn-primary">View Primary</a>
-                                <a href="https://github.com/yashbhosale789/Automatic-License-Plate-Detection"
-                                    target="_blank" class="btn btn-outline-primary">View Alternative</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
-                    <div class="card h-100">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Jarvis Voice Assistant</h3>
-                            <p class="card-text">Developed a Python-based voice assistant utilizing speech recognition
-                                and natural language processing to execute voice commands efficiently.</p>
-                            <p><strong>Technologies:</strong> Python, NLP, Speech Recognition</p>
-                            <a href="https://github.com/yashbhosale789/Jarvis" target="_blank"
-                                class="btn btn-primary">View Project</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Project Modals -->
-    <div class="modal fade" id="project1Modal" tabindex="-1" aria-labelledby="project1ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project1ModalLabel">CAP Application Deployment</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Orchestrated the development and deployment of multiple Cloud Application Programming Model (CAP)
-                        applications to SAP Business Technology Platform (BTP) Cloud Foundry, utilizing HANA Cloud and
-                        PostgreSQL databases for robust data management. The project involved facilitating the migration
-                        of applications from SAP ECC to S/4HANA, including the configuration and activation of standard
-                        applications and the creation of customized Catalogs, Spaces, and Pages to enhance user
-                        experience and accessibility.</p>
-                    <p><strong>Technologies:</strong> SAP BTP, CAP, HANA Cloud, PostgreSQL, Kyma</p>
-                    <p><strong>Achievements:</strong> Streamlined deployment processes, reduced application scalability
-                        challenges, and delivered high-performance solutions for enterprise clients.</p>
-                    <p><strong>Repository:</strong> <a href="https://github.com/yashbhosale789/CAPM-PostgreSQL"
-                            target="_blank">GitHub</a></p>
-                </div>
-            </div>
-        </div>
+        <form id="f"><input id="q" placeholder="Ask about Yash…" aria-label="Ask a question" autocomplete="off"><button aria-label="Send">→</button></form>
+      </div>
     </div>
-    <div class="modal fade" id="project2Modal" tabindex="-1" aria-labelledby="project2ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project2ModalLabel">Generative AI Similarity Search</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Engineered a Generative AI-powered application for similarity search, leveraging SAP AI Core, AI
-                        Launchpad, and HANA Cloud to enable efficient semantic search capabilities. Additionally,
-                        developed an alternative implementation using the open-source Xenoova-Transformer Node.js
-                        library, demonstrating flexibility in technology adoption and optimization for performance.</p>
-                    <p><strong>Technologies:</strong> SAP AI Core, AI Launchpad, HANA Cloud, Node.js</p>
-                    <p><strong>Achievements:</strong> Enhanced search accuracy by 15% and provided a cost-effective
-                        alternative solution for clients.</p>
-                    <p><strong>Repositories:</strong></p>
-                    <ul>
-                        <li><a href="https://github.com/yashbhosale789/Similarity-Search" target="_blank">Primary
-                                Repository</a></li>
-                        <li><a href="https://github.com/yashbhosale789/Similarity-Search-Xenova"
-                                target="_blank">Alternative Implementation (Xenoova-Transformer)</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="project3Modal" tabindex="-1" aria-labelledby="project3ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project3ModalLabel">Conversational AI Chatbot</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Developed a conversational chatbot using SAP GenAI Hub to automate user interactions and enhance
-                        engagement. The chatbot integrated seamlessly with SAP systems, providing real-time responses
-                        and improving operational efficiency.</p>
-                    <p><strong>Technologies:</strong> SAP GenAI Hub, JavaScript</p>
-                    <p><strong>Achievements:</strong> Reduced response time by 30% and increased user satisfaction in
-                        client interactions.</p>
-                    <p><strong>Repository:</strong> <a href="https://github.com/yashbhosale789/CSR-Agent"
-                            target="_blank">GitHub</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="project4Modal" tabindex="-1" aria-labelledby="project4ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project4ModalLabel">Time Series Forecasting</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Developed a machine learning model for time series forecasting using SES, DES, TES, ARIMA,
-                        SARIMA, XGBoost, Prophet, and Random Forest algorithms, integrated with a Streamlit frontend to
-                        optimize predictive analytics. The model delivered accurate forecasts for business planning.</p>
-                    <p><strong>Technologies:</strong> Python, Streamlit, Machine Learning</p>
-                    <p><strong>Achievements:</strong> Achieved a 20% improvement in forecast accuracy for business
-                        planning.</p>
-                    <p><strong>Repositories:</strong></p>
-                    <ul>
-                        <li><a href="https://github.com/yashbhosale789/Time-Series-Forecasting" target="_blank">Primary
-                                Repository</a></li>
-                        <li><a href="https://github.com/yashbhosale789/Time-Series-Forecasting-Enhanced"
-                                target="_blank">Enhanced Implementation</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="project5Modal" tabindex="-1" aria-labelledby="project5ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project5ModalLabel">Human Eye Disease Detection</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Implemented a deep learning application using convolutional neural networks (CNN) for detecting
-                        human eye diseases, showcased through CodeChamps initiatives.</p>
-                    <p><strong>Technologies:</strong> Python, Deep Learning, CNN</p>
-                    <p><strong>Achievements:</strong> Successfully developed a model for accurate detection of eye
-                        diseases, contributing to healthcare technology advancements.</p>
-                    <p><strong>Repository:</strong> <a href="https://github.com/yashbhosale789"
-                            target="_blank">GitHub</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="project6Modal" tabindex="-1" aria-labelledby="project6ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project6ModalLabel">Automatic Number Plate Detection</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Developed an AI-driven application for automatic number plate detection using deep learning
-                        techniques, implemented during CodeChamps initiatives. The project included multiple
-                        implementations to optimize accuracy and performance.</p>
-                    <p><strong>Technologies:</strong> Python, Deep Learning, Computer Vision</p>
-                    <p><strong>Achievements:</strong> Achieved high accuracy in real-time number plate detection,
-                        enhancing automation in vehicle management systems.</p>
-                    <p><strong>Repositories:</strong></p>
-                    <ul>
-                        <li><a href="https://github.com/yashbhosale789/Automatic-Number-Plate-Detection"
-                                target="_blank">Primary Repository</a></li>
-                        <li><a href="https://github.com/yashbhosale789/Automatic-License-Plate-Detection"
-                                target="_blank">Alternative Implementation</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="modal fade" id="project7Modal" tabindex="-1" aria-labelledby="project7ModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="project7ModalLabel">Jarvis Voice Assistant</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <p>Developed a Python-based voice assistant utilizing speech recognition and natural language
-                        processing to execute voice commands efficiently.</p>
-                    <p><strong>Technologies:</strong> Python, NLP, Speech Recognition</p>
-                    <p><strong>Achievements:</strong> Created a versatile assistant capable of handling diverse user
-                        commands, improving user interaction efficiency.</p>
-                    <p><strong>Repository:</strong> <a href="https://github.com/yashbhosale789/Jarvis"
-                            target="_blank">GitHub</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
+  </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">Professional Experience</h2>
-            <div class="row g-4">
-                <div class="col-12" data-aos="fade-up">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Junior Consultant</h3>
-                            <p class="card-text text-muted">Mindsprint, Bangalore, Karnataka, India | June 2024 –
-                                Present</p>
-                            <ul class="list-group list-group-flush">
-                                <li class="list-group-item">Designed and deployed CAP applications to SAP BTP Cloud
-                                    Foundry, utilizing HANA Cloud and PostgreSQL databases.</li>
-                                <li class="list-group-item">Orchestrated migration of applications from ECC to S/4HANA,
-                                    configuring standard applications and creating Catalogs, Spaces, and Pages.</li>
-                                <li class="list-group-item">Developed Generative AI solutions for similarity search and
-                                    retrieval-augmented generation using SAP AI Core and AI Launchpad.</li>
-                                <li class="list-group-item">Engineered a conversational chatbot and a machine learning
-                                    model for time series forecasting.</li>
-                                <li class="list-group-item">Implemented an AI agent for automated invoice status
-                                    notifications using LangChain and LangGraph.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Team Head</h3>
-                            <p class="card-text text-muted">CodeChamps, Chennai, Tamil Nadu, India | October 2020 – May
-                                2024</p>
-                            <ul class="list-group list-group-flush">
-                                <li class="list-group-item">Led development of AI-driven applications, including Human
-                                    Eye Disease Detection and Vehicle Number Plate Recognition using Deep Learning.</li>
-                                <li class="list-group-item">Developed a sorting visualizer and a Python-based voice
-                                    assistant (Jarvis).</li>
-                                <li class="list-group-item">Contributed to web-based solutions enhancing business
-                                    process efficiencies.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- FEATURED -->
+  <section id="work">
+    <h2>Featured work</h2>
+    <div class="bento">
+      <a class="tile proj s4" href="https://github.com/yashbhosale789/Personal-Knowledge-RAG" target="_blank" rel="noopener">
+        <span class="kind">Production RAG</span>
+        <h3>Personal Knowledge OS <span class="live">live</span></h3>
+        <div class="one">Ask your documents. Get a cited answer, or an honest "the documents don't say".</div>
+        <div class="metric"><div><b>0.88</b><span>Recall@3</span></div><div><b>0.83</b><span>MRR</span></div><div><b>236</b><span>PDFs</span></div><div><b>2 GiB</b><span>EC2, $0 budget</span></div></div>
+        <ul>
+          <li>Dense + BM25 → RRF → cross-encoder rerank; a sufficiency gate abstains when evidence is missing</li>
+          <li>A second model family verifies every citation</li>
+          <li>Deploy on merge with rollback, Prometheus + Grafana SLOs, Langfuse traces, LLM-judge gate in CI</li>
+        </ul>
+        <div class="stack"><span>FastAPI</span><span>ChromaDB</span><span>Redis</span><span>React</span><span>Docker</span><span>AWS</span></div>
+      </a>
+      <a class="tile proj s2" href="https://github.com/yashbhosale789/rag-eval-kit" target="_blank" rel="noopener">
+        <span class="kind">Evals</span>
+        <h3>rag-eval-kit</h3>
+        <div class="one">Measure any RAG system through a two-method adapter.</div>
+        <ul>
+          <li>Recall@k and MRR with zero LLM calls</li>
+          <li>Calibrated LLM judge for faithfulness and correctness</li>
+          <li>Paired bootstrap CI + sign test: real gain or noise?</li>
+          <li><code>gate</code> fails CI on regression</li>
+        </ul>
+        <div class="stack"><span>Python</span><span>CLI</span></div>
+      </a>
+      <a class="tile proj s3" href="https://github.com/yashbhosale789/multimodal-rag" target="_blank" rel="noopener">
+        <span class="kind">Agentic · Multimodal</span>
+        <h3>multimodal-rag</h3>
+        <div class="one">An agentic chatbot that reads charts and follows facts across documents.</div>
+        <ul>
+          <li>Vision model transcribes charts, so numbers only in a bar are answerable</li>
+          <li>Neo4j graph expansion: multi-hop questions 0/2 → 2/2</li>
+          <li>Prompt-injection guard, PII masking, audit log</li>
+        </ul>
+        <div class="stack"><span>LangGraph</span><span>Pinecone</span><span>Neo4j</span><span>Gemini</span></div>
+      </a>
+      <a class="tile proj s3" href="https://github.com/yashbhosale789/rag-benchmarks" target="_blank" rel="noopener">
+        <span class="kind">Benchmark</span>
+        <h3>rag-benchmarks</h3>
+        <div class="one">Naive → Advanced → Agentic → Production RAG, one corpus, one table.</div>
+        <div class="metric"><div><b>0.655</b><span>Naive R@3</span></div><div><b>0.742</b><span>Advanced</span></div><div><b>0.876</b><span>Production</span></div></div>
+        <ul><li>Ladder repos: naive-rag, advanced-rag, agentic-rag (LangGraph ReAct + corrective RAG)</li></ul>
+        <div class="stack"><span>rag-eval-kit</span><span>71 labelled questions</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ENTERPRISE -->
+  <section>
+    <h2>Enterprise AI on SAP</h2>
+    <div class="bento">
+      <div class="tile proj small s2"><h3>Similarity Search</h3><p>Semantic search on SAP AI Core, AI Launchpad and HANA Cloud, plus a Transformers.js variant.</p></div>
+      <div class="tile proj small s2"><h3>CSR Agent</h3><p>Conversational customer-service agent on SAP GenAI Hub.</p></div>
+      <div class="tile proj small s2"><h3>CAPM-RAG</h3><p>A GenAI use case on SAP's Cloud Application Programming Model.</p></div>
+      <a class="tile proj small s3" href="https://github.com/yashbhosale789/Github-SOP-Agent-Advanced" target="_blank" rel="noopener"><h3>GitHub SOP Agent</h3><p>Point it at a repo: it writes an SOP, per-file docs and control-flow charts via an LLM.</p></a>
+      <div class="tile small s3"><h3>Archive</h3>
+        <div class="archive" style="margin-top:10px">
+          <a href="https://github.com/yashbhosale789/Automatic-Number-Plate-Detection" target="_blank" rel="noopener">Number plate detection · YOLOv5</a>
+          <a href="https://github.com/yashbhosale789/Time-Series-Forecasting-Enhanced" target="_blank" rel="noopener">Time-series forecasting</a>
+          <a href="https://github.com/yashbhosale789/Jarvis-An-Advanced-AI-ChatBot" target="_blank" rel="noopener">Jarvis chatbot · pgvector</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Education & Certifications Section -->
-    <section id="education" class="py-5">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">Education & Certifications</h2>
-            <div class="row g-4">
-                <div class="col-12" data-aos="fade-up">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Bachelor of Technology in Information Technology</h3>
-                            <p class="card-text text-muted">SRM University, Chennai, India | October 2020 – May 2024</p>
-                            <p class="card-text">Relevant Coursework: Software Development, Database Management,
-                                Artificial Intelligence, Web Development</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="card-title fw-bold">Certifications</h3>
-                            <ul class="list-group list-group-flush">
-                                <li class="list-group-item">SAP Certified Associate – SAP Fiori Application Developer
-                                </li>
-                                <li class="list-group-item">SAP Generative AI Developer</li>
-                                <li class="list-group-item">Generative AI 101 – Udemy</li>
-                                <li class="list-group-item">Machine Learning – Coursera</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="tile s6">
+      <div class="job"><div class="when">Jul 2026 – now</div><div><h3>AI Engineer</h3><ul>
+        <li>Built and operate Personal Knowledge OS: production RAG on AWS with hybrid retrieval, reranking, abstention and citation verification</li>
+        <li>Built rag-eval-kit and used it to benchmark Naive, Advanced, Agentic and Production RAG on one corpus</li>
+        <li>Built multimodal-rag: a LangGraph corrective-RAG agent with chart reading and a Neo4j knowledge graph</li></ul></div></div>
+      <div class="job"><div class="when">Jun 2024 – Jul 2026</div><div><h3>Junior Consultant <span>· Mindsprint</span></h3><ul>
+        <li>GenAI on SAP AI Core: similarity search and RAG; a LangChain/LangGraph agent for invoice-status notifications</li>
+        <li>CAP apps on SAP BTP Cloud Foundry with HANA Cloud and PostgreSQL</li></ul></div></div>
+      <div class="job"><div class="when">Oct 2020 – May 2024</div><div><h3>Team Head <span>· CodeChamps, student tech club at SRM</span></h3><ul><li>Led deep-learning projects: eye-disease detection (CNN), number-plate recognition</li></ul></div></div>
+      <div class="job"><div class="when">2020 – 2024</div><div><h3>B.Tech, Information Technology <span>· SRM University, Chennai</span></h3></div></div>
+      <div class="job"><div class="when">Certifications</div><div><ul style="margin-top:0"><li>SAP Certified Associate – SAP Fiori Application Developer</li><li>SAP Generative AI Developer</li><li>Generative AI 101 – Udemy · Machine Learning – Coursera</li></ul></div></div>
+    </div>
+  </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="section-title display-6 fw-bold text-center" data-aos="fade-up">Contact</h2>
-            <p class="text-center lead mb-5" data-aos="fade-up" data-aos-delay="100">
-                I am available to discuss professional opportunities and collaborative projects. Please contact me using
-                the details below.
-            </p>
-            <div class="d-flex justify-content-center gap-4 flex-wrap">
-                <a href="mailto:bhosalevash789@gmail.com" class="contact-icon" aria-label="Email" data-aos="zoom-in">
-                    <i class="fas fa-envelope fa-2x"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/yashbhosale789" class="contact-icon" aria-label="LinkedIn"
-                    data-aos="zoom-in" data-aos-delay="100">
-                    <i class="fab fa-linkedin fa-2x"></i>
-                </a>
-                <a href="https://github.com/yashbhosale789" class="contact-icon" aria-label="GitHub" data-aos="zoom-in"
-                    data-aos-delay="200">
-                    <i class="fab fa-github fa-2x"></i>
-                </a>
-                <a href="https://drive.google.com/uc?export=download&id=1A-ObeTgT-4h-WNXKWDpQvekV2gcbJ2Ub"
-                    class="contact-icon" aria-label="Download Resume" data-aos="zoom-in" data-aos-delay="300">
-                    <i class="fas fa-file-download fa-2x"></i>
-                </a>
-            </div>
-        </div>
-    </section>
+  <!-- STACK -->
+  <section id="stack">
+    <h2>Stack</h2>
+    <div class="bento">
+      <div class="tile grp s3"><h3>Retrieval &amp; agents</h3><div class="pills"><span>LangGraph</span><span>LangChain</span><span>LlamaIndex</span><span>MCP</span><span>Hybrid search</span><span>Reranking</span><span>ChromaDB</span><span>Pinecone</span><span>Neo4j</span></div></div>
+      <div class="tile grp s3"><h3>Evaluation &amp; observability</h3><div class="pills"><span>LLM judges</span><span>Bootstrap CIs</span><span>Langfuse</span><span>Prometheus</span><span>Grafana</span><span>Pytest</span><span>Playwright</span></div></div>
+      <div class="tile grp s3"><h3>Ship &amp; operate</h3><div class="pills"><span>FastAPI</span><span>React + TS</span><span>Docker</span><span>AWS EC2 · SSM</span><span>GitHub Actions</span><span>Redis</span></div></div>
+      <div class="tile grp s3"><h3>Models &amp; enterprise</h3><div class="pills"><span>Groq</span><span>OpenRouter</span><span>Gemini</span><span>Ollama</span><span>SAP AI Core</span><span>GenAI Hub</span><span>SAP BTP</span></div></div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="py-4 text-center">
-        <p>© 2025 Yash Bhosale. All rights reserved.</p>
-    </footer>
+  <!-- HIRE -->
+  <section id="hire">
+    <div class="tile hireTile s6">
+      <h3>Need a RAG system or agent that actually holds up?</h3>
+      <p>I'm ready to work: AI Engineer roles, and RAG and agent builds that are measured, observable and shipped to production.</p>
+      <div class="cta">
+        <a class="btn pri" href="mailto:bhosaleyash789@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/yashbhosale789" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/yashbhosale789" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1A-ObeTgT-4h-WNXKWDpQvekV2gcbJ2Ub" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Yash Bhosale</footer>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script src="script.js"></script>
 </body>
-
 </html>
