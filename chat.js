@@ -1,5 +1,5 @@
 // Chat client: calls the Worker, falls back to canned answers when it's unset or failing.
-export const WORKER_URL = '';
+export const WORKER_URL = 'https://portfolio-chat.yashbhosale789.workers.dev/chat';
 
 const ANSWERS = [
   [/best|flagship|proud|top/i, "Personal Knowledge OS: a production RAG system live on a 2 GiB AWS instance. Hybrid retrieval with reranking hits Recall@3 0.88 / MRR 0.83 on 236 PDFs, and it abstains when the documents don't support an answer."],

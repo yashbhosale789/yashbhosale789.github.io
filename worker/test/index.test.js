@@ -141,3 +141,8 @@ test('Groq body asks for low reasoning effort', async () => {
   await handleChat(req(user('hi')), env(), g);
   assert.equal(g.calls[0].body.reasoning_effort, 'low');
 });
+
+test('markdown emphasis is stripped from the reply', async () => {
+  const res = await handleChat(req(user('hi')), env(), ok("Yash's standout project is the **Personal Knowledge OS**, see `rag-eval-kit` and __more__."));
+  assert.equal((await res.json()).reply, "Yash's standout project is the Personal Knowledge OS, see rag-eval-kit and more.");
+});

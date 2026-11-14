@@ -50,7 +50,8 @@ export async function handleChat(request, env, fetchImpl) {
       body: JSON.stringify({ model: env.GROQ_MODEL, messages: [{ role: 'system', content: SYSTEM_PROMPT }, ...history], max_tokens: 400, temperature: 0.3, reasoning_effort: 'low' }),
     });
     if (!res.ok) return json(502, { error: `upstream ${res.status}` });
-    const reply = (await res.json())?.choices?.[0]?.message?.content?.trim();
+    // The chat renders plain text, so drop markdown emphasis the model adds despite the prompt.
+    const reply = (await res.json())?.choices?.[0]?.message?.content?.replace(/\*\*|__|`/g, '').trim();
     if (!reply) return json(502, { error: 'empty upstream reply' });
     return json(200, { reply });
   } catch {
