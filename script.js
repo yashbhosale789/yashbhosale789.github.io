@@ -3,25 +3,8 @@ import { askOrFallback } from './chat.js';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// Typed tagline (lines from the GitHub profile)
-const LINES = [
-  '> RAG systems that cite their sources, or abstain',
-  '> Measured, not claimed: evals before opinions',
-  '> LangGraph agents · hybrid retrieval · LLM judges',
-  '> From notebook to production on AWS',
-];
-const linesEl = document.getElementById('lines');
-if (reduced) {
-  linesEl.textContent = LINES[0];
-} else {
-  (async () => {
-    for (let n = 0; ; n++) {
-      const t = LINES[n % LINES.length];
-      for (let i = 1; i <= t.length; i++) { linesEl.textContent = t.slice(0, i); await sleep(28); }
-      await sleep(1800);
-    }
-  })();
-}
+// Static tagline (from the GitHub profile)
+document.getElementById('lines').textContent = '> RAG systems that cite their sources, or abstain';
 
 // Chat
 const msgs = document.getElementById('msgs');

@@ -9,41 +9,42 @@
 <meta property="og:description" content="Yash Bhosale, AI Engineer in Bangalore. Production RAG systems, LangGraph agents and LLM evaluation.">
 <meta property="og:url" content="https://yashbhosale789.github.io/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230c0b16'/><text x='32' y='42' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' fill='%23a78bfa'>YB</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f1011'/><text x='32' y='42' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='500' fill='%232dd4bf'>YB</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script type="module" src="script.js"></script>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <b>yash.ai</b>
+  <b class="brand">Yash Bhosale</b>
   <div class="links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a class="hire" href="#hire">Hire me</a></div>
 </div></nav>
 
 <main class="wrap">
   <!-- HERO + CHAT -->
-  <section style="padding-top:28px">
+  <section class="first">
     <div class="bento">
       <div class="tile hero s4">
-        <div class="tag">AI Engineer · Bangalore </div>
+        <div class="tag">AI Engineer · Bangalore</div>
         <h1>Yash Bhosale</h1>
         <p class="lede">I build retrieval and agent systems that hold up outside a demo, and I measure them before I tune them.</p>
         <div class="lines" id="lines" aria-hidden="true"></div>
         <div class="cta">
           <a class="btn pri" href="#work">See the work</a>
           <a class="btn" href="https://yash-pkb-rag.duckdns.org" target="_blank" rel="noopener">Try my live RAG ↗</a>
-          <a class="btn" href="#hire">Hire me</a>
         </div>
       </div>
       <div class="tile chat s2">
-        <div class="t">✦ Ask my portfolio <span id="offline" hidden>· offline mode</span></div>
-        <div class="msgs" id="msgs" aria-live="polite"><div class="m b">Hi! Ask me anything about Yash's work.</div></div>
+        <div class="t">Ask my portfolio <span id="offline" hidden>· offline mode</span></div>
+        <div class="msgs" id="msgs" aria-live="polite"><div class="m b">Ask anything about Yash's work.</div></div>
         <div class="chips" id="chips">
           <button>What's Yash's best project?</button>
           <button>How does Yash evaluate RAG?</button>
           <button>Can I hire Yash?</button>
         </div>
-        <form id="f"><input id="q" maxlength="500" placeholder="Ask about Yash…" aria-label="Ask a question" autocomplete="off"><button aria-label="Send">→</button></form>
+        <form id="f"><input id="q" maxlength="500" placeholder="Ask" aria-label="Ask a question" autocomplete="off"><button aria-label="Send"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
       </div>
     </div>
   </section>
@@ -53,8 +54,8 @@
     <h2>Featured work</h2>
     <div class="bento">
       <a class="tile proj s4" href="https://github.com/yashbhosale789/Personal-Knowledge-RAG" target="_blank" rel="noopener">
-        <span class="kind">Production RAG</span>
-        <h3>Personal Knowledge OS <span class="live">live</span></h3>
+        <span class="kind"><i>[1]</i> Production RAG</span>
+        <h3>Personal Knowledge OS <span class="live">Live</span></h3>
         <div class="one">Ask your documents. Get a cited answer, or an honest "the documents don't say".</div>
         <div class="metric"><div><b>0.88</b><span>Recall@3</span></div><div><b>0.83</b><span>MRR</span></div><div><b>236</b><span>PDFs</span></div><div><b>2 GiB</b><span>EC2, $0 budget</span></div></div>
         <ul>
@@ -65,8 +66,8 @@
         <div class="stack"><span>FastAPI</span><span>ChromaDB</span><span>Redis</span><span>React</span><span>Docker</span><span>AWS</span></div>
       </a>
       <a class="tile proj s2" href="https://github.com/yashbhosale789/rag-eval-kit" target="_blank" rel="noopener">
-        <span class="kind">Evals</span>
-        <h3>rag-eval-kit</h3>
+        <span class="kind"><i>[2]</i> Evals</span>
+        <h3>RAG Eval Kit</h3>
         <div class="one">Measure any RAG system through a two-method adapter.</div>
         <ul>
           <li>Recall@k and MRR with zero LLM calls</li>
@@ -77,8 +78,8 @@
         <div class="stack"><span>Python</span><span>CLI</span></div>
       </a>
       <a class="tile proj s3" href="https://github.com/yashbhosale789/multimodal-rag" target="_blank" rel="noopener">
-        <span class="kind">Agentic · Multimodal</span>
-        <h3>multimodal-rag</h3>
+        <span class="kind"><i>[3]</i> Agentic · Multimodal</span>
+        <h3>Multimodal Graph RAG</h3>
         <div class="one">An agentic chatbot that reads charts and follows facts across documents.</div>
         <ul>
           <li>Vision model transcribes charts, so numbers only in a bar are answerable</li>
@@ -88,12 +89,17 @@
         <div class="stack"><span>LangGraph</span><span>Pinecone</span><span>Neo4j</span><span>Gemini</span></div>
       </a>
       <a class="tile proj s3" href="https://github.com/yashbhosale789/rag-benchmarks" target="_blank" rel="noopener">
-        <span class="kind">Benchmark</span>
-        <h3>rag-benchmarks</h3>
+        <span class="kind"><i>[4]</i> Benchmark</span>
+        <h3>RAG Benchmarks</h3>
         <div class="one">Naive → Advanced → Agentic → Production RAG, one corpus, one table.</div>
-        <div class="metric"><div><b>0.655</b><span>Naive R@3</span></div><div><b>0.742</b><span>Advanced</span></div><div><b>0.876</b><span>Production</span></div></div>
+        <div class="ladder" role="img" aria-label="Recall@3: Naive 0.655, Advanced 0.742, Production 0.876">
+          <div style="--v:65.5%"><span>Naive</span><i></i><b>0.655</b></div>
+          <div style="--v:74.2%"><span>Advanced</span><i></i><b>0.742</b></div>
+          <div class="top" style="--v:87.6%"><span>Production</span><i></i><b>0.876</b></div>
+        </div>
+        <div class="cap">Recall@3 on 71 labelled questions</div>
         <ul><li>Ladder repos: naive-rag, advanced-rag, agentic-rag (LangGraph ReAct + corrective RAG)</li></ul>
-        <div class="stack"><span>rag-eval-kit</span><span>71 labelled questions</span></div>
+        <div class="stack"><span>RAG Eval Kit</span></div>
       </a>
     </div>
   </section>
@@ -107,7 +113,7 @@
       <div class="tile proj small s2"><h3>CAPM-RAG</h3><p>A GenAI use case on SAP's Cloud Application Programming Model.</p></div>
       <a class="tile proj small s3" href="https://github.com/yashbhosale789/Github-SOP-Agent-Advanced" target="_blank" rel="noopener"><h3>GitHub SOP Agent</h3><p>Point it at a repo: it writes an SOP, per-file docs and control-flow charts via an LLM.</p></a>
       <div class="tile small s3"><h3>Archive</h3>
-        <div class="archive" style="margin-top:10px">
+        <div class="archive">
           <a href="https://github.com/yashbhosale789/Automatic-Number-Plate-Detection" target="_blank" rel="noopener">Number plate detection · YOLOv5</a>
           <a href="https://github.com/yashbhosale789/Time-Series-Forecasting-Enhanced" target="_blank" rel="noopener">Time-series forecasting</a>
           <a href="https://github.com/yashbhosale789/Jarvis-An-Advanced-AI-ChatBot" target="_blank" rel="noopener">Jarvis chatbot · pgvector</a>
@@ -122,14 +128,14 @@
     <div class="tile s6">
       <div class="job"><div class="when">Jul 2026 – now</div><div><h3>AI Engineer</h3><ul>
         <li>Built and operate Personal Knowledge OS: production RAG on AWS with hybrid retrieval, reranking, abstention and citation verification</li>
-        <li>Built rag-eval-kit and used it to benchmark Naive, Advanced, Agentic and Production RAG on one corpus</li>
-        <li>Built multimodal-rag: a LangGraph corrective-RAG agent with chart reading and a Neo4j knowledge graph</li></ul></div></div>
-      <div class="job"><div class="when">Jun 2024 – Jul 2026</div><div><h3>Junior Consultant <span>· Mindsprint</span></h3><ul>
+        <li>Built RAG Eval Kit and used it to benchmark Naive, Advanced, Agentic and Production RAG on one corpus</li>
+        <li>Built Multimodal Graph RAG: a LangGraph corrective-RAG agent with chart reading and a Neo4j knowledge graph</li></ul></div></div>
+      <div class="job"><div class="when">Jun 2024 – Jul 2026</div><div><h3>Full Stack Developer <span>· Mindsprint</span></h3><ul>
         <li>GenAI on SAP AI Core: similarity search and RAG; a LangChain/LangGraph agent for invoice-status notifications</li>
         <li>CAP apps on SAP BTP Cloud Foundry with HANA Cloud and PostgreSQL</li></ul></div></div>
       <div class="job"><div class="when">Oct 2020 – May 2024</div><div><h3>Team Head <span>· CodeChamps, student tech club at SRM</span></h3><ul><li>Led deep-learning projects: eye-disease detection (CNN), number-plate recognition</li></ul></div></div>
       <div class="job"><div class="when">2020 – 2024</div><div><h3>B.Tech, Information Technology <span>· SRM University, Chennai</span></h3></div></div>
-      <div class="job"><div class="when">Certifications</div><div><ul style="margin-top:0"><li>SAP Certified Associate – SAP Fiori Application Developer</li><li>SAP Generative AI Developer</li><li>Generative AI 101 – Udemy · Machine Learning – Coursera</li></ul></div></div>
+      <div class="job"><div class="when">Certifications</div><div><ul class="flat"><li>SAP Certified Associate – SAP Fiori Application Developer</li><li>SAP Generative AI Developer</li><li>Generative AI 101 – Udemy · Machine Learning – Coursera</li></ul></div></div>
     </div>
   </section>
 
@@ -147,7 +153,7 @@
   <!-- HIRE -->
   <section id="hire">
     <div class="tile hireTile s6">
-      <h3>Need a RAG system or agent that actually holds up?</h3>
+      <h3>Need a RAG system or agent that holds up in production?</h3>
       <p>I'm ready to work: AI Engineer roles, and RAG and agent builds that are measured, observable and shipped to production.</p>
       <div class="cta">
         <a class="btn pri" href="mailto:bhosaleyash789@gmail.com">Email me</a>
